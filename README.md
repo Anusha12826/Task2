@@ -5,7 +5,7 @@ Status code-200 OK
 cache-control-no-store, no-cache, must-revalidate
 content-type-text/html; charset=UTF-8
 server-Apache
-**#Task1.2**
+**Task1.2**
 C:\Users\kondr>curl -v http://example.com
 * Host example.com:80 was resolved.
 * IPv6: (none)
